@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1024</width>
+    <height>683</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1024</width>
+    <height>683</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>1024</width>
+    <height>683</height>
+   </size>
+  </property>
+  <property name="font">
+   <font>
+    <family>Nimbus Sans [URW ]</family>
+    <italic>true</italic>
+    <bold>true</bold>
+   </font>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* Estilo para los campos de texto */
+QLineEdit {
+    background-color: #fcfcfc; /* Un blanco casi puro para máximo contraste */
+    color: #333333;           /* Texto oscuro, fácil de leer */
+    border: 2px solid #5a5a5a; /* Un borde sutil pero visible */
+    border-radius: 5px;       /* Bordes redondeados para un toque moderno */
+    padding: 8px 12px;         /* Espacio interno para que el texto respire */
+    font-size: 14px;
+}
+
+/* Estilo cuando el usuario hace clic en el campo */
+QLineEdit:focus {
+    border: 2px solid #3daee9; /* Un azul de KDE Plasma para resaltar */
+}
+
+/* Estilo para el botón Entrar */
+QPushButton {
+    background-color: #3daee9; /* El mismo azul para coherencia */
+    color: white;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 15px; /* Separación extra del campo de contraseña */
+}
+
+/* Efecto cuando pasas el ratón por encima del botón */
+QPushButton:hover {
+    background-color: #5bc0de; /* Un azul más claro para dar feedback */
+}</string>
+  </property>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>310</x>
+     <y>50</y>
+     <width>411</width>
+     <height>101</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Hack Nerd Font Propo</family>
+     <pointsize>36</pointsize>
+     <italic>false</italic>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="text">
+    <string>Iniciar Sesión</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="txtUsuario">
+   <property name="geometry">
+    <rect>
+     <x>370</x>
+     <y>180</y>
+     <width>300</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>300</width>
+     <height>350</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">border: 1px solid;
+border-color: rgb(120, 120, 120);
+border-radius: 15px;</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="txtPassword">
+   <property name="geometry">
+    <rect>
+     <x>370</x>
+     <y>280</y>
+     <width>301</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>OpenSymbol</family>
+     <pointsize>-1</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">border: 1px solid;
+border-color: rgb(120, 120, 120);
+border-radius: 15px;
+padding-left: 7px;</string>
+   </property>
+   <property name="echoMode">
+    <enum>QLineEdit::Normal</enum>
+   </property>
+   <property name="placeholderText">
+    <string>Contraseña</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton">
+   <property name="geometry">
+    <rect>
+     <x>400</x>
+     <y>400</y>
+     <width>241</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="cursor">
+    <cursorShape>PointingHandCursor</cursorShape>
+   </property>
+   <property name="text">
+    <string>Entrar</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

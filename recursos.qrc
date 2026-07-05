@@ -1,0 +1,6 @@
+<!DOCTYPE RCC><RCC version="1.0">
+<qresource prefix="/iconos">
+    <file>ojo_abierto.png</file>
+    <file>ojo_cerrado.png</file>
+</qresource>
+</RCC>
